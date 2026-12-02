@@ -1,10 +1,10 @@
 {
   "environment": "DEV",
-  "timestamp": "2026-11-30T20:03:15.889045+00:00",
+  "timestamp": "2026-12-01T20:03:22.825064+00:00",
   "dashboards": {
     "active": {
       "has_trades": true,
-      "trade_count": 14230,
+      "trade_count": 14548,
       "enabled": true
     },
     "legacy": {
