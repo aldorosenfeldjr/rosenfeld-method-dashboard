@@ -1,10 +1,10 @@
 {
   "environment": "PRD",
-  "timestamp": "2026-12-09T20:02:43.497150+00:00",
+  "timestamp": "2026-12-10T20:02:22.975004+00:00",
   "dashboards": {
     "active": {
       "has_trades": true,
-      "trade_count": 121,
+      "trade_count": 125,
       "enabled": true
     },
     "legacy": {
